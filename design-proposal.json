@@ -1,0 +1,13 @@
+{
+  "site": "animaretreatbali",
+  "industry": "boutique-hotel-retreat",
+  "style": { "primary": "#11 Dark Luxury", "supporting": [], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Jost"],
+  "palette": ["#010027", "#F3A121"],
+  "hero": "full-bleed crossfading resort photos under a solid navy sticky bar; oversized thin wordmark-style heading bottom-left with word-by-word rise",
+  "sections": ["crossfade hero", "navy 3-column magazine: portrait reel | statement | stacked photos", "giant ANIMA = soul typographic band over asymmetric photos", "room index list driving a large crossfading photo", "navy 4px-gap bento for the urban villa", "six expanding vertical photo panels for experiences", "four element cards: water fire wind sound", "drag slider of nearby destinations with distance chips", "food collage + chef portraits", "team portraits + four dog cards", "two-row opposite marquee gallery", "split lobby photo + navy contact panel", "compact navy footer"],
+  "motifs": ["soul-spiral emblem from the logo as a faint static watermark"],
+  "components": ["RoomIndex", "ExpandingPanels", "ElementCards", "DragSlider", "DualMarquee", "WordRise"],
+  "header": "sticky solid navy bar, logo left, sentence-case menu, orange Book button",
+  "footer": "compact navy band, logo + one link row + contact + socials"
+}

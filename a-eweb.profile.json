@@ -1,0 +1,33 @@
+{
+  "site": "animaretreatbali",
+  "originalUrl": "https://animaretreatbali.com/",
+  "originalDomain": "animaretreatbali.com",
+  "siteType": "single-page",
+  "industry": "boutique-hotel-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Jost (Futura-style match for the logo wordmark and the original futura-lt-w01-light)", "allowed": ["Jost"], "maxFamilies": 1 },
+  "colours": { "brand": ["#010027", "#F3A121"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "User: grid/image gaps must not exceed 5px; no play/pause buttons; no slide numbers.",
+    "Room photo galleries on the original site are 404; room-to-photo mapping inferred from descriptions."
+  ]
+}

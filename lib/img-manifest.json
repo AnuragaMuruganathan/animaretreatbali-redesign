@@ -1,0 +1,600 @@
+{
+ "hero-pool": {
+  "w": 1600,
+  "h": 916,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Main swimming pool and open lobby at Anima Retreat"
+ },
+ "hero-palms": {
+  "w": 1600,
+  "h": 916,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Infinity pool lined with coconut palms"
+ },
+ "hero-garden": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   480,
+   960,
+   1600,
+   1920
+  ],
+  "alt": "Tropical garden in front of the living pavilion"
+ },
+ "hero-room": {
+  "w": 1600,
+  "h": 916,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Suite with canopy bed and wooden floors"
+ },
+ "guests-hug": {
+  "w": 960,
+  "h": 604,
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Guests sharing a warm moment at Anima"
+ },
+ "garden-lawn": {
+  "w": 960,
+  "h": 640,
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Traveller palms around the garden lawn"
+ },
+ "soul-tree": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Morning practice beside the carved tree trunk"
+ },
+ "soul-buddha": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Stone statue seen through banana leaves"
+ },
+ "room-ganesha": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Ganesha house bedroom with canopy bed"
+ },
+ "room-gladak": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Gladak teak-wood house framed by garden plants"
+ },
+ "room-mandala": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Mandala two-floor house with staircase"
+ },
+ "room-wayang": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Wayang room with wooden floors and garden windows"
+ },
+ "room-kecil": {
+  "w": 1143,
+  "h": 519,
+  "widths": [
+   480,
+   960,
+   1143
+  ],
+  "alt": "Kecil double room with canopy bed"
+ },
+ "room-sungai": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Garden path beside Sungai House"
+ },
+ "edge-house": {
+  "w": 600,
+  "h": 800,
+  "widths": [
+   480,
+   600
+  ],
+  "alt": "Villa The Edge loft-style living space"
+ },
+ "edge-night": {
+  "w": 984,
+  "h": 738,
+  "widths": [
+   480,
+   960,
+   984
+  ],
+  "alt": "Villa The Edge living room at night"
+ },
+ "edge-pool": {
+  "w": 984,
+  "h": 738,
+  "widths": [
+   480,
+   960,
+   984
+  ],
+  "alt": "Villa The Edge pool lit at night"
+ },
+ "edge-aerial": {
+  "w": 1419,
+  "h": 738,
+  "widths": [
+   480,
+   960,
+   1419
+  ],
+  "alt": "Aerial view of Villa The Edge and its garden"
+ },
+ "exp-spa": {
+  "w": 1400,
+  "h": 975,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Hot stone massage in the garden spa"
+ },
+ "exp-yoga": {
+  "w": 1400,
+  "h": 933,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Yoga class in the open-air shala"
+ },
+ "exp-rituals": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Guests gathered around the sacred fire circle"
+ },
+ "exp-healing": {
+  "w": 1400,
+  "h": 934,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Meditation silhouette at sunset"
+ },
+ "exp-dance": {
+  "w": 1400,
+  "h": 875,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alt": "Balinese dancer in traditional costume"
+ },
+ "exp-excursions": {
+  "w": 1000,
+  "h": 666,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alt": "Pura Taman Ayun temple towers"
+ },
+ "rit-water": {
+  "w": 600,
+  "h": 450,
+  "widths": [
+   480,
+   600
+  ],
+  "alt": "Priest blessing a guest during Melukat"
+ },
+ "rit-fire": {
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alt": "Fire ceremony circle in the jungle"
+ },
+ "rit-wind": {
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alt": "Wind purification led by the priest"
+ },
+ "rit-sound": {
+  "w": 498,
+  "h": 578,
+  "widths": [
+   480,
+   498
+  ],
+  "alt": "Sound healing with Tibetan singing bowls"
+ },
+ "ex-kelecung": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Pantai Kelecung rock formations"
+ },
+ "ex-pasut": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Long black-sand shore of Pantai Pasut"
+ },
+ "ex-waterfall": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Waterfall hidden in the Tabanan jungle"
+ },
+ "ex-jatiluwih": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Jatiluwih rice terraces"
+ },
+ "ex-tanahlot": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Tanah Lot temple on its rock"
+ },
+ "ex-beratan": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Ulun Danu Beratan temple on the lake"
+ },
+ "ex-beji": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Statues at Pura Beji Amerta Gangga"
+ },
+ "ex-tamanayun": {
+  "w": 900,
+  "h": 599,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Pura Taman Ayun"
+ },
+ "ex-butterfly": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Atlas moth at Bali Butterfly Park"
+ },
+ "ex-rambut": {
+  "w": 446,
+  "h": 365,
+  "widths": [
+   446
+  ],
+  "alt": "Carved temple gate"
+ },
+ "food-table": {
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "alt": "Guests sharing dinner by the pool"
+ },
+ "food-plate": {
+  "w": 900,
+  "h": 641,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Nasi campur on a banana leaf"
+ },
+ "food-mie": {
+  "w": 900,
+  "h": 675,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Local dishes served at lunch"
+ },
+ "food-bowl": {
+  "w": 900,
+  "h": 675,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Dragon fruit smoothie bowl"
+ },
+ "food-drink": {
+  "w": 700,
+  "h": 700,
+  "widths": [
+   480,
+   700
+  ],
+  "alt": "Fresh orange cocktail"
+ },
+ "chef-luhgede": {
+  "w": 363,
+  "h": 490,
+  "widths": [
+   363
+  ],
+  "alt": "Chef LuhGede"
+ },
+ "chef-dewa": {
+  "w": 363,
+  "h": 490,
+  "widths": [
+   363
+  ],
+  "alt": "Chef Dewa"
+ },
+ "team-dewa": {
+  "w": 440,
+  "h": 590,
+  "widths": [
+   440
+  ],
+  "alt": "Pak Dewa, resort manager"
+ },
+ "team-ibu": {
+  "w": 440,
+  "h": 590,
+  "widths": [
+   440
+  ],
+  "alt": "Ibu Mita and Ibu Risal, housekeeping"
+ },
+ "dog-thor": {
+  "w": 640,
+  "h": 427,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Thor, the golden founder of Anima"
+ },
+ "furry-family": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alt": "Two of the resort dogs waiting for a cuddle"
+ },
+ "dog-django": {
+  "w": 640,
+  "h": 427,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Django, the white dog"
+ },
+ "dog-ginger": {
+  "w": 257,
+  "h": 309,
+  "widths": [
+   257
+  ],
+  "alt": "Ginger, the black princess"
+ },
+ "dog-baloo": {
+  "w": 800,
+  "h": 534,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Baloo, the brown guardian"
+ },
+ "g-pool": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Main pool"
+ },
+ "g-second-pool": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Second swimming pool"
+ },
+ "g-living": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Living pavilion with red cushions"
+ },
+ "g-yoga": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Group yoga practice"
+ },
+ "g-garden": {
+  "w": 900,
+  "h": 585,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Palm garden"
+ },
+ "g-lunch": {
+  "w": 900,
+  "h": 548,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Lunch with guests"
+ },
+ "exc-beach": {
+  "w": 1182,
+  "h": 665,
+  "widths": [
+   480,
+   960,
+   1182
+  ],
+  "alt": "One of the resort dogs on the black-sand beach nearby"
+ },
+ "g-thor-pool": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Thor greeting a guest in the pool"
+ },
+ "g-yoga-shala": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Partner yoga in the shala"
+ },
+ "g-sweat": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Ceremony gathering"
+ },
+ "g-gladak": {
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Lounge chairs facing the garden"
+ },
+ "g-guests": {
+  "w": 900,
+  "h": 544,
+  "widths": [
+   480,
+   900
+  ],
+  "alt": "Happy guests"
+ },
+ "lobby": {
+  "w": 1600,
+  "h": 916,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Open lobby and pool at Anima Retreat"
+ }
+}
