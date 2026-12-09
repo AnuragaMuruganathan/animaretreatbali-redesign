@@ -46,3 +46,6 @@ qa/
 # deploy hygiene
 audit/
 *.log
+
+.vercel
+.env*
